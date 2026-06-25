@@ -1,0 +1,425 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A1B2C3D4E5F6A7B8C9D0E2F3 /* SetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1D2E3F4A5B6C7D8E9F0A1B2 /* SetupView.swift */; };
+		07EE9281AECE40F6B021C220 /* ColumnConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5F6A7B8C9D0E2F3A4B5C6D7 /* ColumnConfig.swift */; };
+		18C6552399A541C0BB7271E9 /* FMPService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8A9B0C1D2E3F4A5B6C7D8E9 /* FMPService.swift */; };
+		313BBAB6AB8648468C2AD05F /* Formatters.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3F4A5B6C7D8E9F0A1B2C3D4 /* Formatters.swift */; };
+		4BF868D79E314E97B9EB86C2 /* WatchlistViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9B0C1D2E3F4A5B6C7D8E9F0 /* WatchlistViewModel.swift */; };
+		6C772AB897D04354A69253C5 /* StockData.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7F8A9B0C1D2E3F4A5B6C7D8 /* StockData.swift */; };
+		84FD300FC9FC43B0BACC2DB7 /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6E689DA61AD43EEAEAB2DB8 /* AppConfig.swift */; };
+		853A851771E748C4AD6EE6D9 /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6E689DA61AD43EEAEAB2DB8 /* AppConfig.swift */; };
+		AA11BB22CC33DD44EE55FF66 /* Secrets.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA11BB22CC33DD44EE55FF77 /* Secrets.swift */; };
+		AA11BB22CC33DD44EE55FF88 /* Secrets.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA11BB22CC33DD44EE55FF77 /* Secrets.swift */; };
+		952A0120D9CE4FB098BF0CDD /* MacStockWatchlistApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 456E86A0D8BC496FBCE18D1B /* MacStockWatchlistApp.swift */; };
+		97E8C13A9B1847EAAE7A4429 /* MacWatchlistView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0EE245B4ACD34E4495A83860 /* MacWatchlistView.swift */; };
+		B2C3D4E5F6A7B8C9D0E2F3A4 /* AddTickerSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2E3F4A5B6C7D8E9F0A1B2C3 /* AddTickerSheet.swift */; };
+		B6C7D8E9F0A1B2C3D4E5F6A7 /* StockWatchlistApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6E7F8A9B0C1D2E3F4A5B6C7 /* StockWatchlistApp.swift */; };
+		B8C9D0E2F3A4B5C6D7E8F9A0 /* ManageColumnsSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7B8C9D0E2F3A4B5C6D7E8F9 /* ManageColumnsSheet.swift */; };
+		C3D4E5F6A7B8C9D0E2F3A4B5 /* Formatters.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3F4A5B6C7D8E9F0A1B2C3D4 /* Formatters.swift */; };
+		C7D8E9F0A1B2C3D4E5F6A7B8 /* StockData.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7F8A9B0C1D2E3F4A5B6C7D8 /* StockData.swift */; };
+		D4E5F6A7B8C9D0E2F3A4B5C6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F4A5B6C7D8E9F0A1B2C3D4E5 /* Assets.xcassets */; };
+		D8E9F0A1B2C3D4E5F6A7B8C9 /* FMPService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8A9B0C1D2E3F4A5B6C7D8E9 /* FMPService.swift */; };
+		E9F0A1B2C3D4E5F6A7B8C9D0 /* WatchlistViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9B0C1D2E3F4A5B6C7D8E9F0 /* WatchlistViewModel.swift */; };
+		F0A1B2C3D4E5F6A7B8C9D0E1 /* WatchlistView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0C1D2E3F4A5B6C7D8E9F0A1 /* WatchlistView.swift */; };
+		F6A7B8C9D0E2F3A4B5C6D7E8 /* ColumnConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5F6A7B8C9D0E2F3A4B5C6D7 /* ColumnConfig.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		4AF203FE2FCA888000725376 /* WatchlistTableView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchlistTableView.swift; sourceTree = "<group>"; };
+		0EE245B4ACD34E4495A83860 /* MacWatchlistView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacWatchlistView.swift; sourceTree = "<group>"; };
+		456E86A0D8BC496FBCE18D1B /* MacStockWatchlistApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacStockWatchlistApp.swift; sourceTree = "<group>"; };
+		59256602EB41481BA1DAE6C8 /* Price Tracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Price Tracker.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		A5B6C7D8E9F0A1B2C3D4E5F6 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A7B8C9D0E2F3A4B5C6D7E8F9 /* ManageColumnsSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ManageColumnsSheet.swift; sourceTree = "<group>"; };
+		A9B0C1D2E3F4A5B6C7D8E9F0 /* WatchlistViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchlistViewModel.swift; sourceTree = "<group>"; };
+		B0C1D2E3F4A5B6C7D8E9F0A1 /* WatchlistView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchlistView.swift; sourceTree = "<group>"; };
+		C1D2E3F4A5B6C7D8E9F0A1B2 /* SetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupView.swift; sourceTree = "<group>"; };
+		C5D6E7F8A9B0C1D2E3F4A5B6 /* Price Tracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Price Tracker.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D2E3F4A5B6C7D8E9F0A1B2C3 /* AddTickerSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddTickerSheet.swift; sourceTree = "<group>"; };
+		D6E7F8A9B0C1D2E3F4A5B6C7 /* StockWatchlistApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StockWatchlistApp.swift; sourceTree = "<group>"; };
+		E6E689DA61AD43EEAEAB2DB8 /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfig.swift; sourceTree = "<group>"; };
+		AA11BB22CC33DD44EE55FF77 /* Secrets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Secrets.swift; sourceTree = "<group>"; };
+		E3F4A5B6C7D8E9F0A1B2C3D4 /* Formatters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Formatters.swift; sourceTree = "<group>"; };
+		E5F6A7B8C9D0E2F3A4B5C6D7 /* ColumnConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColumnConfig.swift; sourceTree = "<group>"; };
+		E7F8A9B0C1D2E3F4A5B6C7D8 /* StockData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StockData.swift; sourceTree = "<group>"; };
+		F4A5B6C7D8E9F0A1B2C3D4E5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F8A9B0C1D2E3F4A5B6C7D8E9 /* FMPService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FMPService.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E5F6A7B8C9D0E1F2A3B4C5D6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C8D9D283ED934288BEF827E4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A3B4C5D6E7F8A9B0C1D2E3F4 /* StockWatchlistSwift */ = {
+			isa = PBXGroup;
+			children = (
+				D6E7F8A9B0C1D2E3F4A5B6C7 /* StockWatchlistApp.swift */,
+				E6E689DA61AD43EEAEAB2DB8 /* AppConfig.swift */,
+				AA11BB22CC33DD44EE55FF77 /* Secrets.swift */,
+				E7F8A9B0C1D2E3F4A5B6C7D8 /* StockData.swift */,
+				F8A9B0C1D2E3F4A5B6C7D8E9 /* FMPService.swift */,
+				A9B0C1D2E3F4A5B6C7D8E9F0 /* WatchlistViewModel.swift */,
+				B0C1D2E3F4A5B6C7D8E9F0A1 /* WatchlistView.swift */,
+				C1D2E3F4A5B6C7D8E9F0A1B2 /* SetupView.swift */,
+				D2E3F4A5B6C7D8E9F0A1B2C3 /* AddTickerSheet.swift */,
+				E5F6A7B8C9D0E2F3A4B5C6D7 /* ColumnConfig.swift */,
+				A7B8C9D0E2F3A4B5C6D7E8F9 /* ManageColumnsSheet.swift */,
+				E3F4A5B6C7D8E9F0A1B2C3D4 /* Formatters.swift */,
+				F4A5B6C7D8E9F0A1B2C3D4E5 /* Assets.xcassets */,
+				A5B6C7D8E9F0A1B2C3D4E5F6 /* Info.plist */,
+				4AF203FE2FCA888000725376 /* WatchlistTableView.swift */,
+			);
+			path = StockWatchlistSwift;
+			sourceTree = "<group>";
+		};
+		F3B612398684466ABD606E45 /* StockWatchlistMac */ = {
+			isa = PBXGroup;
+			children = (
+				456E86A0D8BC496FBCE18D1B /* MacStockWatchlistApp.swift */,
+				0EE245B4ACD34E4495A83860 /* MacWatchlistView.swift */,
+			);
+			path = StockWatchlistMac;
+			sourceTree = "<group>";
+		};
+		B4C5D6E7F8A9B0C1D2E3F4A5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C5D6E7F8A9B0C1D2E3F4A5B6 /* Price Tracker.app */,
+				59256602EB41481BA1DAE6C8 /* Price Tracker.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F2A3B4C5D6E7F8A9B0C1D2E3 = {
+			isa = PBXGroup;
+			children = (
+				A3B4C5D6E7F8A9B0C1D2E3F4 /* StockWatchlistSwift */,
+				F3B612398684466ABD606E45 /* StockWatchlistMac */,
+				B4C5D6E7F8A9B0C1D2E3F4A5 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B2C3D4E5F6A7B8C9D0E1F2A3 /* StockWatchlistSwift */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A7B8C9D0E1F2A3B4C5D6E7F8 /* Build configuration list for PBXNativeTarget "StockWatchlistSwift" */;
+			buildPhases = (
+				C3D4E5F6A7B8C9D0E1F2A3B4 /* Sources */,
+				E5F6A7B8C9D0E1F2A3B4C5D6 /* Frameworks */,
+				D4E5F6A7B8C9D0E1F2A3B4C5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = StockWatchlistSwift;
+			productName = "Price Tracker";
+			productReference = C5D6E7F8A9B0C1D2E3F4A5B6 /* Price Tracker.app */;
+			productType = "com.apple.product-type.application";
+		};
+		8ADA915A462F4920B1EADDD1 /* The businesses Mac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E516D65AE46B49558670A428 /* Build configuration list for PBXNativeTarget "The businesses Mac" */;
+			buildPhases = (
+				EA708C3EE49740EFAAAC9201 /* Sources */,
+				C8D9D283ED934288BEF827E4 /* Frameworks */,
+				1A7014CCA1AB4675B581B7CA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "The businesses Mac";
+			productName = "Price Tracker";
+			productReference = 59256602EB41481BA1DAE6C8 /* Price Tracker.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A1B2C3D4E5F6A7B8C9D0E1F2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					B2C3D4E5F6A7B8C9D0E1F2A3 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					8ADA915A462F4920B1EADDD1 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = F6A7B8C9D0E1F2A3B4C5D6E7 /* Build configuration list for PBXProject "StockWatchlistSwift" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F2A3B4C5D6E7F8A9B0C1D2E3;
+			productRefGroup = B4C5D6E7F8A9B0C1D2E3F4A5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B2C3D4E5F6A7B8C9D0E1F2A3 /* StockWatchlistSwift */,
+				8ADA915A462F4920B1EADDD1 /* The businesses Mac */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D4E5F6A7B8C9D0E1F2A3B4C5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D4E5F6A7B8C9D0E2F3A4B5C6 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1A7014CCA1AB4675B581B7CA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C3D4E5F6A7B8C9D0E1F2A3B4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B6C7D8E9F0A1B2C3D4E5F6A7 /* StockWatchlistApp.swift in Sources */,
+				853A851771E748C4AD6EE6D9 /* AppConfig.swift in Sources */,
+				AA11BB22CC33DD44EE55FF66 /* Secrets.swift in Sources */,
+				C7D8E9F0A1B2C3D4E5F6A7B8 /* StockData.swift in Sources */,
+				D8E9F0A1B2C3D4E5F6A7B8C9 /* FMPService.swift in Sources */,
+				E9F0A1B2C3D4E5F6A7B8C9D0 /* WatchlistViewModel.swift in Sources */,
+				F0A1B2C3D4E5F6A7B8C9D0E1 /* WatchlistView.swift in Sources */,
+				A1B2C3D4E5F6A7B8C9D0E2F3 /* SetupView.swift in Sources */,
+				B2C3D4E5F6A7B8C9D0E2F3A4 /* AddTickerSheet.swift in Sources */,
+				F6A7B8C9D0E2F3A4B5C6D7E8 /* ColumnConfig.swift in Sources */,
+				B8C9D0E2F3A4B5C6D7E8F9A0 /* ManageColumnsSheet.swift in Sources */,
+				C3D4E5F6A7B8C9D0E2F3A4B5 /* Formatters.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EA708C3EE49740EFAAAC9201 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				952A0120D9CE4FB098BF0CDD /* MacStockWatchlistApp.swift in Sources */,
+				97E8C13A9B1847EAAE7A4429 /* MacWatchlistView.swift in Sources */,
+				84FD300FC9FC43B0BACC2DB7 /* AppConfig.swift in Sources */,
+				AA11BB22CC33DD44EE55FF88 /* Secrets.swift in Sources */,
+				6C772AB897D04354A69253C5 /* StockData.swift in Sources */,
+				18C6552399A541C0BB7271E9 /* FMPService.swift in Sources */,
+				4BF868D79E314E97B9EB86C2 /* WatchlistViewModel.swift in Sources */,
+				07EE9281AECE40F6B021C220 /* ColumnConfig.swift in Sources */,
+				313BBAB6AB8648468C2AD05F /* Formatters.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		B8C9D0E1F2A3B4C5D6E7F8A9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		C9D0E1F2A3B4C5D6E7F8A9B0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D0E1F2A3B4C5D6E7F8A9B0C1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSET_CATALOG_COMPILER_OPTIMIZATION = space;
+				BUNDLE_DISPLAY_NAME = "Price Tracker";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 48878VFKZK;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = StockWatchlistSwift/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.harry.StockWatchlistSwift;
+				PRODUCT_NAME = "Price Tracker";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		E1F2A3B4C5D6E7F8A9B0C1D2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSET_CATALOG_COMPILER_OPTIMIZATION = space;
+				BUNDLE_DISPLAY_NAME = "Price Tracker";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 48878VFKZK;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = StockWatchlistSwift/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.harry.StockWatchlistSwift;
+				PRODUCT_NAME = "Price Tracker";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		F8157FED3B954C89A64D06BF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_DISPLAY_NAME = "Price Tracker";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 48878VFKZK;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleName = "Price Tracker";
+				INFOPLIST_KEY_CFBundleDisplayName = "Price Tracker";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.harry.TheBusinessesMac;
+				PRODUCT_MODULE_NAME = TheBusinessesMac;
+				PRODUCT_NAME = "Price Tracker";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		FD0703647FBA43AD97F48B51 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_DISPLAY_NAME = "Price Tracker";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 48878VFKZK;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleName = "Price Tracker";
+				INFOPLIST_KEY_CFBundleDisplayName = "Price Tracker";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.harry.TheBusinessesMac;
+				PRODUCT_MODULE_NAME = TheBusinessesMac;
+				PRODUCT_NAME = "Price Tracker";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A7B8C9D0E1F2A3B4C5D6E7F8 /* Build configuration list for PBXNativeTarget "StockWatchlistSwift" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D0E1F2A3B4C5D6E7F8A9B0C1 /* Debug */,
+				E1F2A3B4C5D6E7F8A9B0C1D2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E516D65AE46B49558670A428 /* Build configuration list for PBXNativeTarget "The businesses Mac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F8157FED3B954C89A64D06BF /* Debug */,
+				FD0703647FBA43AD97F48B51 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F6A7B8C9D0E1F2A3B4C5D6E7 /* Build configuration list for PBXProject "StockWatchlistSwift" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B8C9D0E1F2A3B4C5D6E7F8A9 /* Debug */,
+				C9D0E1F2A3B4C5D6E7F8A9B0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A1B2C3D4E5F6A7B8C9D0E1F2 /* Project object */;
+}
